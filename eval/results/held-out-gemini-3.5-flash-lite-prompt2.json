@@ -1,0 +1,1862 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "promptVersion": "2",
+  "promptHash": "7bafe9796c8bb0e0ea10b53e7b3091953fe9379ff1ab0de23235858d88159eb4",
+  "split": "held-out",
+  "photos": 300,
+  "missing": 0,
+  "excluded": {
+    "editedCopies": 8943,
+    "conflictingLabels": 34,
+    "duplicates": 9
+  },
+  "agreement": {
+    "hits": 205,
+    "total": 300,
+    "rate": 0.6833333333333333,
+    "interval95": [
+      0.6286582253552765,
+      0.7333725169788871
+    ]
+  },
+  "poorGradedGood": {
+    "hits": 0,
+    "total": 100,
+    "rate": 0,
+    "interval95": [
+      0,
+      0.03699480747600191
+    ]
+  },
+  "declined": {
+    "hits": 0,
+    "total": 300,
+    "rate": 0,
+    "interval95": [
+      0,
+      0.012643429997735661
+    ]
+  },
+  "byLabel": {
+    "good": {
+      "good": 60,
+      "fair": 34,
+      "poor": 6,
+      "cannot_grade": 0
+    },
+    "fair": {
+      "good": 17,
+      "fair": 63,
+      "poor": 20,
+      "cannot_grade": 0
+    },
+    "poor": {
+      "good": 0,
+      "fair": 18,
+      "poor": 82,
+      "cannot_grade": 0
+    }
+  },
+  "results": [
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251119_201444954_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single banana with some bruising and dark spots on the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260114_010532.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single bitter melon is visible with a fresh appearance and no notable defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260116_030039.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "The photo shows a single cucumber that is mostly blackened, discolored, and shows signs of decay."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251118-WA0007.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A green citrus fruit with noticeable discoloration and scabbing on the rind."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260116_030636.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a green papaya with noticeable scabbing and discoloration over much of the surface."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20260120_095816793_HDR_AE.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "One red tomato is visible, featuring a central cut or crack with some browning."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251118_164855671_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A green Thai eggplant with a fresh appearance and attached stem."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251127-WA0008.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A small pineapple is visible with green leaves and noticeable browning on parts of the fruit skin."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251120_203447321_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single banana with dark bruising and skin discoloration."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260204_152131.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green cucumber with a fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251121-WA0014.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green lime with a fresh appearance is visible on a white cloth."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260116_025950.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single bitter melon is visible against a white background with a fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20251123_013004.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a green feijoa with some minor surface scarring, slight wrinkling, and localized discoloration near the stem end."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251126_192534763_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single tomato with a fresh appearance and minor color variation."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251118_165046488_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A green Thai eggplant with stem and calyx is visible against a light background."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251125-WA0029.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A small pineapple is visible with fresh appearance and green crown leaves."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251120_203124771_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single yellow banana with dark bruising and spotting along its body."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260114_005318.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single bitter melon is visible against a plain background with a fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260116_030049.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "A single cucumber is visible with extensive dark discoloration and decay covering most of its surface."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251121-WA0012.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "An orange with mostly green skin is shown on a white cloth surface."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20251121_081111.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green papaya with a fresh appearance and a few small surface marks."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20260120_095801010_HDR_AE.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single red tomato shows some visible wrinkling on the surface."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251106_160524433_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green and yellow striped eggplant with a stem and a few minor marks."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251128-WA0028.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "The photo shows a pineapple with extensive shriveling, discoloration, and mold on the fruit body, along with browned and dry leaves."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/Banana (18).jpeg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single yellow banana with a green stem is visible."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251117_155850.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green bitter melon is visible with a fresh appearance and no significant defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20251103_090445.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber with noticeable yellowing of the green skin."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251115-WA0006.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One green citrus fruit is visible with a few small dark marks on the surface."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260116_030529.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A green papaya is visible with noticeable browning and discoloration on the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251110_093818863_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red tomato with a fresh appearance and at most a few small marks or specks."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251118_164832765_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A small green fruit with a stem cap is centered on a light-colored background."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251127-WA0028.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A whole pineapple with green leaves and a yellowish-brown rind is visible against a white cloth background."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251121_144207358_HDR_AE.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single banana with noticeable browning and bruising across its yellow skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260114_005307.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single fresh bitter melon is visible against a light background with no apparent defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260114_010241.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single green cucumber with noticeable surface scarring and slight discoloration."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251117-WA0006.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green lime with a fresh appearance and no visible defects."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260114_004531.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a green papaya with some surface scarring and minor blemishes."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251124_192536497_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red tomato with a fresh appearance and minor surface marks."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251120_201443322_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single round green eggplant is visible with a fresh appearance and no significant defects."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251128-WA0039.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A whole pineapple with fresh fruit body and green crown showing slight dry tips on a few leaves."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251119_201407916_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single banana with some discoloration, bruising, and minor blemishes on its skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251121_081605.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single bitter melon is visible with some discoloration and minor surface defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260116_030041.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "The cucumber is severely discolored, heavily browned, and shows signs of decay over most of its surface."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251115-WA0007.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A green orange is visible with some light scarring on the rind."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260116_030659.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A green papaya is visible with some discoloration and minor surface defects."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251122_210412254_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red tomato is shown with a fresh appearance and no visible defects."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/eggplant.jpeg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single eggplant is visible with noticeable shriveling and minor discoloration on the skin."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/pineapple(20).jpeg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a pineapple with a fresh appearance and a few dry leaf tips on the rind."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/Banana (10).jpeg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single yellow banana with a green stem is visible against a white background."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251117_155604.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single bitter melon is visible on a light-colored surface with a fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260114_005454.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber with noticeable yellowing and some browning and spotting on parts of the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG_20251106_160155180_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "An orange with green skin and an attached stem with a leaf is visible."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260116_030643.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single green mango with some surface blemishes and discoloration."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251108_121406157_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red tomato is visible with a fresh appearance and at most a few small marks."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251124_192951880_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green striped round eggplant is visible with a few small surface marks."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/pineapple(19).jpeg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A whole pineapple with green leaves and a fresh appearance is visible."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251102_081029133_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single yellow banana is visible with a few small marks and specks on its skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260120_004855.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green bitter melon with a fresh appearance and no visible defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260114_010355.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single cucumber with yellowing and slight wrinkling on its green skin."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251121-WA0024.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "An orange with green and yellow skin is visible against a white background."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260114_004402.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a green papaya with minor surface scarring."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251126_192526309_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red plum tomato is visible on a light background with a couple of small surface marks."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251120_202157584_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green Thai eggplant is visible on a white background with a clean and fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251130-WA0001.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A whole pineapple is visible with fresh appearance and standard dry tips on the leaves."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251120_203529730_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single banana is visible with noticeable bruising and discoloration on the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251117_155836.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single bitter melon with a stem attached."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260116_030136.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "An over-mature and heavily shriveled cucumber with significant browning and dark discoloration."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG_20251102_080116826_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A green orange with a stem and leaf is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20251121_081140.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A green papaya is visible with some surface scabbing and minor skin blemishes."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251130_181250222_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One red tomato is visible with a fresh appearance and no apparent defects."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251120_203641641_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single banana with noticeable bruising and black spotting on the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260114_010544.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One bitter melon is visible with a fresh appearance and no significant defects."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251122_205643417_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One green round eggplant is visible with a fresh appearance and a few small marks on the stem."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG-20251115-WA0017.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A green orange is visible with a few small brown specks on its skin."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20251025_122111.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green papaya is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251102_075554150_HDR_AE.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows one tomato with a small cut or hole and a minor spot on its surface."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251119_200103566_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green round eggplant is visible with a few small surface marks."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251128-WA0026.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a small pineapple with some browning on the fruit skin and dry, brown leaves."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251119_201519593_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single banana is visible with some bruising, dark spots, and discoloration on its skin."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG_20251107_113920647_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "An orange with green skin and an attached leaf is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20260114_010555.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One bitter melon is visible with a fresh appearance and no significant defects."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20260116_030653.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a green papaya with some surface blemishes and minor shriveling."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/eggplant(2).jpeg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A small purple eggplant is visible with noticeable shriveling on the left side."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251125-WA0032.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A whole pineapple is visible against a white fabric background with fresh green leaves and a firm fruit body."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260204_152137.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single green cucumber is visible with a fresh appearance and no major defects."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260114_005531.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A cucumber is visible with noticeable yellowing and some browning on parts of the skin."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251120_203920743_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single tomato with a fresh appearance and minor normal coloration."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251119_201435680_HDR.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A single banana with yellow and green skin, showing some bruising and minor dark spots."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG_20251107_114815734_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows the green leafy crown of a pineapple."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251121_081701.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with some yellowing and discoloration on its surface."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG_20251106_160112741_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single green citrus fruit with a fresh appearance and a few minor blemishes."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260116_030156.jpg",
+      "label": "good",
+      "grade": "poor",
+      "summary": "The photograph shows a single green produce item with extensive discoloration, surface scarring, and deep wrinkling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Fresh Papaya(1-4)/IMG_20251123_013000.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "The photo shows a single green fruit with some minor bruising and surface markings."
+    },
+    {
+      "path": "Processed Data/Fresh Tomato(1-10)/IMG_20251127_191906626_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single red tomato is visible with a smooth surface and minimal blemishes."
+    },
+    {
+      "path": "Processed Data/Fresh pineapple(1-15)/IMG-20251127-WA0032.jpg",
+      "label": "good",
+      "grade": "fair",
+      "summary": "A small pineapple is visible with yellow and brown coloring on the rind and some dried leaf tips."
+    },
+    {
+      "path": "Processed Data/Fresh Banana(1-4)/IMG_20251103_192513053_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single yellow banana is visible on a white surface with a few small dark specks."
+    },
+    {
+      "path": "Processed Data/Fresh eggplant(1-4)/IMG_20251127_192941460_HDR.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "A single round green and white striped eggplant is visible with a fresh appearance."
+    },
+    {
+      "path": "Processed Data/Fresh Bittermelon(1-3)/IMG_20251121_081514.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "The photo shows a single bitter melon with a fresh appearance and light green skin."
+    },
+    {
+      "path": "Processed Data/Fresh Cucumber(1-6)/IMG_20260204_152114.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "One green cucumber is visible on a white surface with a few small marks."
+    },
+    {
+      "path": "Processed Data/Fresh Orange(1-9)/IMG_20251107_113912507_HDR_AE.jpg",
+      "label": "good",
+      "grade": "good",
+      "summary": "An orange with green and yellow skin is visible."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20251123_013340.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with noticeable yellowing and aging on its surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155442.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green cucumber with noticeable yellowing and discoloration on the skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260120_004456.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a chayote squash with extensive shriveling and deep discoloration covering much of the surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251124_191428358_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green and yellow orange with some wrinkling around the center."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG-20251207-WA0033.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A small pineapple is visible with dry and brown leaves at the top. The fruit body shows normal coloring with minimal defects."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251122_210922390_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single orange-red tomato with noticeable shriveling and wrinkling on its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251122_112303606_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana is visible with noticeable dark bruising and scarring across its peel."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251121_142948919_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single round green eggplant is visible with a fresh appearance and a few small marks."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20251123_013400.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a single piece of produce, possibly a bitter melon, that exhibits extensive mold growth, discoloration, and decay over its surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260122_003541.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed piece of produce that is heavily browned, shriveled, and misshapen."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260123_013738.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a chayote squash with noticeable brown scarring and discoloration across much of its green skin, but it remains firm-looking."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251120_202820700_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green and yellow citrus fruit with some minor wrinkling and spotting."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG-20251205-WA0041.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single pineapple with dry, browned leaves and some aging on the crown, while the fruit body appears relatively firm."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251130_181811219_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "One tomato is visible with some wrinkling and spotting on the skin."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251122_112712251_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single banana with noticeable browning, bruising, and some wrinkling."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251127_192452434_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The image shows a single round green and yellow eggplant with minor shriveling and discoloration."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260122_003125.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with noticeable yellowing and aging at the bottom end, but it retains a firm-looking, textured surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260120_005125.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a severely shriveled, discolored, and decayed cucumber."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260125_005125.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green chayote squash with noticeable shriveling and surface scarring."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251123_221512837_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "An orange with green and yellow skin is visible."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG-20251205-WA0023.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a small pineapple with mostly dry and brown leaves on the crown."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251122_210916901_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The tomato shows deep wrinkling and shriveling over most of its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251124_190833889_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a banana with skin that is mostly blackened and browned."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251126_193610543_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green Thai eggplant with noticeable wrinkling on the skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260116_025935.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon that is turning yellow and green with noticeable aging."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155633.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green and yellow striped melon with some discoloration and scarring on the skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20251031_164014.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a green, heavily textured item with extensive surface defects and mold."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251122_112942110_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green-skinned orange with noticeable shriveling and wrinkling across the surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251116_220805642_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single pineapple with dry, brown leaves and some aging visible on the crown."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251121_145835516_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "One orange-red tomato is visible with some surface wrinkling and small dark spots near the stem."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251106_155654677_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana shows noticeable bruising and dark discoloration across much of its yellow skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251201_190306847_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a Thai eggplant with noticeable discoloration, displaying patches of yellowing on its skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004814.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with noticeable yellowing and some aging on one end."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260122_003530.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed piece of produce with extensive dark discoloration and shriveling."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260214_025253.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green papaya with noticeable surface scarring, discoloration, and skin blemishes across its body."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251201_132957443_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single orange with noticeable dark spots and minor blemishes on the rind."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG-20251205-WA0039.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single pineapple with dry, brown leaves aging on top, while the fruit itself appears mostly firm."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251119_200838937_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single red tomato with noticeable wrinkling and slight shriveling on the left side."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251124_191045265_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "A single banana is visible with extensive blackening, browning, and bruising covering most of its skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251126_193452532_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single round light green eggplant rests on a white surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260116_025914.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The bitter melon shows advanced yellowing and discoloration over a significant portion of its surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20251112_164824.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that is largely yellowed and discolored with some minor bruising."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20251124_022602.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green fruit with some surface marks and slight wrinkling."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251123_221408581_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "One green-skinned citrus fruit is visible against a light background."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251117_141232698_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A whole pineapple with fresh fruit and some dry, brown tips on the crown leaves."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251113_123854648_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single red tomato with noticeable wrinkling on one side."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251123_105654611_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single yellow banana with prominent black bruising and discoloration on its skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251201_190556169_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a small green eggplant viewed from the top with visible browning on the stem and calyx."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260116_025905.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a bitter melon that is heavily yellowed and browning with visible aging over much of the surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155336.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a single cucumber that exhibits severe yellowing, browning, and softening over the majority of its surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260123_013740_1.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The image shows a single green chayote squash with noticeable rough brown scarring and russeting across much of its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251123_221457046_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "The photo shows a single orange with green and yellow skin and a small mark near the stem."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG-20251207-WA0023.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a pineapple with noticeable browning and aging on the crown leaves, while the fruit body appears relatively firm."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251112_113745665_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single red tomato with some wrinkling on the skin is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251122_112249767_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single yellow banana is visible with a dark bruise and several smaller marks on its skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251121_142932809_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A green gourd-like produce item with a stem is shown on a light fabric background. The skin shows noticeable wrinkling and discoloration."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004817.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with noticeable yellowing and some surface discoloration on one side."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260125_005609.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed, shriveled, and browned item with heavy discoloration and surface damage."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20251124_022528.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single round green fruit is visible with a fresh appearance and minor surface marks."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG-20251130-WA0036.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green and yellow orange with some surface scarring and discoloration."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251123_223238994_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A pineapple shows noticeable dryness and browning on its outer rind and leaves."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251126_192105237_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single plum tomato is visible on a white surface with a fresh appearance and no major defects."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251106_155408138_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana is visible with noticeable browning and bruising on its skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260116_025826.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a piece of bitter melon that is shriveled, discolored, and shows signs of decay."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251124_193412741_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single round green and light green striped eggplant is visible on a white surface with minor surface marks."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260125_005530.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The cucumber is heavily decayed, showing extensive dark discoloration, shriveling, and soft or sunken areas across most of the surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG-20251130-WA0038.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "The photo shows a single green-skinned orange with minor surface blemishes and normal coloration."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251119_202448923_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A whole pineapple is visible with some browning on the crown leaves and dry tips."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260214_025211.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "An elongated green fruit is shown with noticeable surface scarring and discoloration."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251119_200645356_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The tomato shows deep wrinkling and shriveling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251124_191127086_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a banana with skin that is mostly blackened and browned."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251130_182043533_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "The photo shows a single green and striped round eggplant with its stem attached. It has a fresh appearance with only a few small marks visible."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260122_003123.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a bitter melon with some yellowing and aging at the bottom end and a long stem."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155354.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single short, plump green cucumber with surface scarring and some browning."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260214_025206.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "An elongated green fruit with some surface scuffing and discoloration is visible."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251118_165541388_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green-skinned orange with noticeable wrinkling around the center stem area."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251119_202443250_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a pineapple with some dry and browned leaves near the base of the crown, but the fruit itself appears relatively normal."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251115_121502429_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single orange-red tomato with noticeable wrinkling on its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251107_113717675_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana is visible with noticeable browning and bruising on its skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251127_192710982_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "The photo shows a single round green eggplant with a stem. The produce is fresh with no visible defects."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20251123_013458.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "A single bitter melon is visible with extensive yellowing, discoloration, and mold growth across its surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20251112_164842.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber with noticeable yellowing of the green skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20260214_025243.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single green papaya is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG-20251127-WA0048.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "An orange with green-yellow skin and a few small marks is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251120_204734712_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single pineapple with dry, brown leaves indicating aging, while the fruit body appears relatively firm."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251112_113508438_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single tomato with yellowish-orange coloring shows small brown spots and bruising on its surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20260123_182053023_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana is visible with extensive browning and dark spotting across much of the skin."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251126_193206994_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a green round eggplant with some wrinkling and minor surface blemishes."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20260116_025850.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "The photo shows a piece of bitter melon that is shriveled and decaying."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155305_1.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A short green cucumber is visible with noticeable discoloration and surface scarring across the skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20251124_022525.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single green fruit with some rough texture and minor scarring on the skin."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251130_180324639_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "An orange with some greenish-yellow discoloration and minor blemishes on the rind."
+    },
+    {
+      "path": "Processed Data/Semi fresh Pineapple (15-25)/IMG_20251123_223204461_HDR.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a pineapple with some brown, dry leaves indicating aging, while the fruit body appears relatively firm."
+    },
+    {
+      "path": "Processed Data/Semi fresh Tomato(10-24)/IMG_20251118_170519341_HDR.jpg",
+      "label": "fair",
+      "grade": "poor",
+      "summary": "A single tomato is visible with severe shriveling and wrinkling over much of the surface."
+    },
+    {
+      "path": "Processed Data/Semi fresh banana(4-7)/IMG_20251122_112828723_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "A single banana is visible with noticeable browning and bruising on its skin and stem."
+    },
+    {
+      "path": "Processed Data/Semi_Fresh eggplant(4-8)/IMG_20251130_182113661_HDR.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A single round green and white Thai eggplant is visible on a white surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Bittermelon ( 3-5)/IMG_20251121_081446.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a ripe bitter melon with significant yellowing of the skin."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Cucumber(6-12)/IMG_20260212_155307.jpg",
+      "label": "fair",
+      "grade": "fair",
+      "summary": "The photo shows a single cucumber with noticeable yellowing and rough skin texture over the surface."
+    },
+    {
+      "path": "Processed Data/Semi Fresh Papaya(4-7)/IMG_20251124_021927.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "The photo shows a green, oblong produce item with a textured surface and a circular stem end."
+    },
+    {
+      "path": "Processed Data/Semi fresh Orange(9-20)/IMG_20251115_121801070_HDR_AE.jpg",
+      "label": "fair",
+      "grade": "good",
+      "summary": "A green orange is visible resting on a white surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20251124_022325.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a single bitter melon with yellowing and some aging."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251123_012442.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber with noticeable yellowing of its green skin and some minor surface blemishes."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251230-WA0036.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed piece of produce that is deeply browned, shriveled, and collapsed."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260202_032528_1.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a piece of heavily decayed, misshapen produce covered in mold and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20260128-WA0033.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The image shows a pineapple with extensive shriveling, mold, and severe aging across the fruit and leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG-20260207-WA0036.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A red tomato with a large dark sunken area of decay on the top surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251111_142325221_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The banana is entirely blackened, severely shriveled, and aged."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251110_094439924_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single purple eggplant with severe shriveling and wrinkling over most of its body."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260120_004936.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A small decorative gourd is shown with visible mold and shriveling."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251121_080655.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a pale, yellowish cucumber with minor spotting and discoloration on its skin."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251114-WA0012.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An orange is shown with severe browning and a sunken soft area on the skin."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260125_005225.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The image shows a single green produce item with noticeable discoloration and surface scarring."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20260128-WA0035.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The pineapple shows extensive mold growth over the fruit portion and significant browning and drying on the crown leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20251116_220231934_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single tomato is visible with severe rot, discoloration, and skin breakdown near the top."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20260124_113146551_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is shown with extensive blackening and significant shriveling over most of the skin."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251123_222348778_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green eggplant with extensive shriveling and wrinkling over the entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260122_003458.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a piece of bitter melon heavily covered in white mold and showing significant decay."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251123_012402.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that has significant yellowing and discoloration across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251215-WA0019.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single orange with extensive shriveling, discoloration, and mold or decay on the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260130_163434.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green, pear-shaped piece of produce with extensive shriveling and dark discoloration over the entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20260128-WA0027.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The pineapple shows severe decay with extensive mold growth, dark discoloration, and dried, brown leaves covering the fruit."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG-20260219-WA0005.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "A single red tomato is visible, showing noticeable surface marks, minor bruising, and slight wrinkling."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251110_093739292_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is shown with skin that is mostly blackened and heavily wrinkled."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251126_194106823_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green, shriveled eggplant with extensive wrinkling over much of the item."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20251124_022432.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An overripe gourd with visible mold and discoloration is shown on a light surface."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251202_015514.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that has yellowed significantly, indicating aging."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251215-WA0017.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The orange shows extensive shriveling, dark discoloration, and mold."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260125_005214.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green papaya with extensive mold and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG_20251127_193342841_HDR.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "A pineapple is shown with some dry and brown leaves near the base of the crown, while the fruit itself appears firm."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20251130_180723689_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single tomato with significant shriveling, discoloration, and skin defects."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251112_112627848_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single banana that is heavily shriveled, dark brown, and mostly blackened."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251126_194116624_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The pepper shows severe shriveling and extensive decay around the stem area."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260123_014007.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single bitter melon is visible with extensive mold, discoloration, and shriveling."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251123_012423.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that has significant yellowing and discoloration across its surface, though it remains firm-looking."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20260128-WA0001.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed, dark, and shriveled orange resting on a white fabric background."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260202_032521.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The image shows a dark, heavily discolored and decayed object that could be badly rotted produce."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251215-WA0039.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The pineapple shows severe shriveling and aging, with mostly dry and brown leaves and a heavily weathered exterior."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG-20260207-WA0002.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "A red tomato is visible with shriveling on the left side and yellowed spots on the upper surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251115_121038222_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The banana is extensively browned, shriveled, and blackened over its entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251127_191414334_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single green fruit that is deeply shriveled and has decayed areas."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20260122_003107.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single severely decayed piece of produce that is mostly blackened and heavily damaged, making its original type difficult to determine."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20251202_021834.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The produce item is heavily shriveled and covered in patches of white mold and decay."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260125_005840.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single decayed item covered in mold and shriveling."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20260130-WA0103.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a heavily decomposed and discolored piece of produce with extensive mold and rot over the entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251230-WA0021.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A pineapple shows extensive mold growth and heavily dried, brown leaves around the base and crown."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20260126_223515554_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The tomato is severely shriveled with deep wrinkles and prominent cracking across the surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20260124_113119102_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The banana shows heavy browning and blackening across the entire skin along with noticeable shriveling."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251125_211439509_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single shriveled green vegetable is visible with deep wrinkling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260122_003514.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a dried and shriveled bitter melon with visible mold and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20260202_032555.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single decayed item that is browned, shriveled, and misshapen."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251207-WA0009.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An orange with extensive discoloration, dark patches, and shriveling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260123_013703.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green, oblong produce item with extensive shriveling, discoloration, and mold growth across the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20260130-WA0137.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A pineapple is visible with severe mold growth covering the fruit and extensive dry, brown leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20260126_223719862_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The tomato shows severe shriveling and a dark, recessed decay spot."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20260124_113235979_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is shown with skin that is mostly blackened and browned, along with visible shriveling over much of the item."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251120_204354341_HDR.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a green and white striped eggplant with noticeable shriveling and wrinkling across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260125_005715.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single piece of bitter melon that is heavily discolored, shriveled, and shows signs of mold and decay."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251202_015510.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The cucumber shows noticeable yellowing of the green vegetable skin along with some light browning."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20260130-WA0101.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An extremely shriveled, heavily discolored and decayed orange item sits on a white surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20251202_021705.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a piece of green citrus fruit covered in extensive white mold and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251215-WA0034.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The pineapple shows severe browning, shriveling, and aging across the entirety of the fruit and leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20251126_191907575_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a tomato with deep wrinkling and shriveling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251114_213936280_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is shown with skin that is entirely blackened and deeply shriveled."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251201_133305082_HDR.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a single green round eggplant with noticeable shriveling and wrinkling on its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20251029_095308.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A bitter melon showing extensive yellowing, shriveling, and areas of mold or decay across the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251124_021837.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The cucumber is predominantly yellow and pale green with some spotting and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20260128-WA0008.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An orange with heavily shriveled, dried, and darkened skin is visible."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260202_032724_1.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows one avocado with extensive dark discoloration, shriveling, and areas of mold and soft or sunken spots over much of the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251215-WA0044.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a pineapple with extensive shriveling and browning of the fruit and leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20251130_180813904_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The tomato is severely shriveled with extensive discoloration and dark spots covering most of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251201_132654626_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a banana that is heavily shriveled and entirely blackened."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251127_191339612_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green pepper that is heavily shriveled with deep wrinkling and discoloration across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260123_014000_1.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single bitter melon is visible, showing extensive yellowing, browning, shriveling, and areas of rot across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251123_012448.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber with noticeable yellowing and some minor spotting."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251114-WA0009.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An orange is shown with extensive browning and discoloration over much of the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260202_032511_1.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The image shows a dark, crusted, and misshapen object resembling badly decayed produce."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20260130-WA0127.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a severely decayed and shriveled pineapple with extensive mold and dried, brown leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20260123_182328347_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single tomato is visible with deep wrinkling, shriveling, and a soft, sunken area with dark decay."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251114_213856317_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single banana that is entirely blackened, shriveled, and deeply aged."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251115_122018484_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green eggplant with deep wrinkling and shriveling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20260125_005616.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single bitter melon with advanced yellowing, discoloration, and mold growth."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20260128-WA0005.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a severely decayed piece of produce, completely covered in dark discoloration and mold, with a collapsed and shriveled appearance."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251123_012342.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that has yellowed significantly across its entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260123_013616.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green, oblong piece of produce with extensive shriveling, discoloration, and white mold growth across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251227-WA0038.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A small pineapple is shown with severe shriveling, discoloration, and mostly brown and dry leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG_20260128_095252659_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The tomato shows deep wrinkling and shriveling over much of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251201_132600273_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is visible with skin that is mostly blackened and heavily shriveled."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251127_191408315_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a green pepper that is heavily shriveled, collapsed, and shows signs of decay with sunken and discolored areas."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20251202_015914.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single shriveled and moldy bitter melon with a long dried stem."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251202_015425.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The photo shows a cucumber that has yellowed extensively and shows minor surface marks."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251114-WA0017.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows an orange with extensive browning, dark spots, and signs of decay."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260202_032736_1.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a piece of produce with extensive mold growth and dark discoloration covering most of the surface."
+    },
+    {
+      "path": "Processed Data/Rotten Pineapple(25-35)/IMG-20251227-WA0023.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a severely decayed pineapple with extensive mold growth and heavily dried, brown leaves."
+    },
+    {
+      "path": "Processed Data/Rotten Tomato(24-35)/IMG-20260219-WA0019.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A tomato is visible showing severe decay, mold, and discoloration across a large portion of the item."
+    },
+    {
+      "path": "Processed Data/Rotten banana(7-13)/IMG_20251109_111832046_HDR_AE.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single banana is shown with extensive browning, blackening, and shriveling over most of the surface."
+    },
+    {
+      "path": "Processed Data/Rotten eggplant(8-15)/IMG_20251127_191346251_HDR.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "A single green pepper is heavily shriveled and wrinkled across its entire surface."
+    },
+    {
+      "path": "Processed Data/Rotten Bittermelon(5-8)/IMG_20251202_020008.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The image shows a single piece of produce heavily covered in white mold and discoloration."
+    },
+    {
+      "path": "Processed Data/Rotten Cucumber(12-20)/IMG_20251124_021829.jpg",
+      "label": "poor",
+      "grade": "fair",
+      "summary": "The cucumber has significant yellowing and discoloration across its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Orange(20-35)/IMG-20251114-WA0016.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "An orange shows extensive browning, dark discoloration, and shriveling over most of its surface."
+    },
+    {
+      "path": "Processed Data/Rotten Papaya(7-12)/IMG_20260125_005209.jpg",
+      "label": "poor",
+      "grade": "poor",
+      "summary": "The photo shows a single green fruit with extensive mold, discoloration, and shriveling over much of the item."
+    }
+  ]
+}

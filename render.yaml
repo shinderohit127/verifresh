@@ -1,0 +1,18 @@
+# One free web service. It serves both the API and the web app.
+# The database is on Neon, because Render's free Postgres expires after 30 days.
+services:
+  - type: web
+    name: verifresh
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Render asks for these two when the service is created. Never write them here.
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false

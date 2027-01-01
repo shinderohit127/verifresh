@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cucumber",
+    "title": "Cucumber",
+    "produce": "cucumber",
+    "supplier": "Green Row Farm (sample)",
+    "lot": "SAMPLE-1",
+    "credit": {
+      "text": "Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa and Md Jakir Hossain, AgriFreshNET dataset",
+      "source": "https://doi.org/10.17632/42m5tb7yv9.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "banana",
+    "title": "Banana",
+    "produce": "banana",
+    "supplier": "Harbor Fruit (sample)",
+    "lot": "SAMPLE-2",
+    "credit": {
+      "text": "Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa and Md Jakir Hossain, AgriFreshNET dataset",
+      "source": "https://doi.org/10.17632/42m5tb7yv9.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "tomato",
+    "title": "Tomato",
+    "produce": "tomato",
+    "supplier": "Hillside Growers (sample)",
+    "lot": "SAMPLE-3",
+    "credit": {
+      "text": "Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa and Md Jakir Hossain, AgriFreshNET dataset",
+      "source": "https://doi.org/10.17632/42m5tb7yv9.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "orange",
+    "title": "Orange",
+    "produce": "orange",
+    "supplier": "Citrus Lane (sample)",
+    "lot": "SAMPLE-4",
+    "credit": {
+      "text": "Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa and Md Jakir Hossain, AgriFreshNET dataset",
+      "source": "https://doi.org/10.17632/42m5tb7yv9.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "VeriFresh",
+    "slug": "verifresh",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "VeriFresh uses the camera to photograph produce as it is delivered.",
+          "photosPermission": "VeriFresh uses your photos so you can grade a picture you already took.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "verifresh"
+  }
+}

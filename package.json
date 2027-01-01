@@ -1,0 +1,28 @@
+{
+  "name": "verifresh",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "api",
+    "app"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:api": "node --env-file-if-exists=.env --watch api/src/server.ts",
+    "dev:app": "npm run web -w app",
+    "build": "npm run build -w app",
+    "start": "node --env-file-if-exists=.env api/src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json && npm run typecheck -w app",
+    "eval": "node --env-file-if-exists=.env eval/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
