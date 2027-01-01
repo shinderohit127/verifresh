@@ -2,7 +2,9 @@
 
 VeriFresh helps the person receiving a produce delivery record its condition before the truck leaves. They photograph the produce, get an AI grade of its visible condition, accept or reject the delivery, and send the supplier a report that shows whether anything was changed afterwards.
 
-**Status:** works locally, not deployed yet. In a held-out test the AI grade matched the label on 68.3% (205 of 300) of photos. [Details and limits](#accuracy).
+**[Try the live demo](https://verifresh-0xba.onrender.com)**: no sign-up, and four sample deliveries to grade. The free server sleeps when idle, so the first visit can take about a minute to load.
+
+**Status:** v1 is live. In a held-out test the AI grade matched the label on 68.3% (205 of 300) of photos. [Details and limits](#accuracy).
 
 ## How it works
 

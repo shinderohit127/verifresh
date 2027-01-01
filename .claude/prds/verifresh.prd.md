@@ -43,9 +43,9 @@ We'll know we're right when **receivers we interview say they would send this re
 ## Delivery Milestones
 | # | Milestone | Outcome | Status | Plan |
 |---|---|---|---|---|
-| 1 | Working inspection | A receiver can go from photo to shared report | complete (local) | [plan](../plans/verifresh-mvp.plan.md) |
+| 1 | Working inspection | A receiver can go from photo to shared report | complete | [plan](../plans/verifresh-mvp.plan.md) |
 | 2 | Measured accuracy | The app states how often it agrees with human labels | complete: 205 of 300 | [plan](../plans/verifresh-mvp.plan.md) |
-| 3 | Live demo | Anyone can try it from a link | pending | [plan](../plans/verifresh-mvp.plan.md) |
+| 3 | Live demo | Anyone can try it from a link | complete: [live site](https://verifresh-0xba.onrender.com) | [plan](../plans/verifresh-mvp.plan.md) |
 | 4 | User validation | 2-3 receiver interviews confirm or change the direction | pending | - |
 
 ## Open Questions

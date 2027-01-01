@@ -46,9 +46,9 @@ npm run eval         # accuracy test; needs a Gemini key and photos in eval/data
 - `z.config({ jitless: true })` must stay at the top of `shared/src/index.ts`, or the browser's security policy reports errors.
 - Record payloads are stored as text, not jsonb, because jsonb reorders keys and would change the hash.
 
-## Status (January 1, 2027)
+## Status (January 2, 2027)
 
-Works locally with real Gemini grading. Held-out accuracy is measured and published: 205 of 300 (68.3%), prompt version 2. Four credited samples are in `api/samples/`. Runs on iOS in Expo Go (simulator only; see README). Not done yet: real Postgres, standalone iOS build, anything on Android, deployment.
+Live at https://verifresh-0xba.onrender.com (Render free plan, Neon `production`). Pushing to `main` redeploys it. `verifresh.onrender.com` is someone else's app. Held-out accuracy is measured and published: 205 of 300 (68.3%), prompt version 2. Four credited samples are in `api/samples/`. Runs on iOS in Expo Go (simulator only; see README). Not done yet: standalone iOS build, anything on Android.
 
 - The published figure lives in `shared/src/accuracy.ts` and `README.md`. `eval/published.test.ts` fails if either stops matching the results file, or if `PROMPT_VERSION` changes without a new held-out run.
 - Sample photos are served exactly as stored. Re-encoding one changes its hash and drops its credit from reports.
