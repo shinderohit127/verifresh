@@ -4,6 +4,10 @@ VeriFresh helps the person receiving a produce delivery record its condition bef
 
 **[Try the live demo](https://verifresh-0xba.onrender.com)**: no sign-up, and four sample deliveries to grade. The free server sleeps when idle, so the first visit can take about a minute to load.
 
+[![A wrinkled, rotting tomato beside the words: Bad delivery? Get it on record before the truck leaves.](brag-output/brag.jpg)](brag-output/brag.mp4)
+
+**[Watch the 25-second video](brag-output/brag.mp4)**: a sample delivery from photo to report.
+
 **Status:** v1 is live. In a held-out test the AI grade matched the label on 68.3% (205 of 300) of photos. [Details and limits](#accuracy).
 
 ## How it works
@@ -92,9 +96,11 @@ It sends 13 photos a minute, so the held-out test takes about 25 minutes. Gemini
 
 It uses original photos only. The dataset's edited copies, exact duplicates and photos filed under two labels are left out, and each folder contributes about equally.
 
-## Sample photos
+## Credits
 
 The four sample deliveries in `api/samples/` use AgriFreshNET photos by Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa and Md Jakir Hossain ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), resized. The supplier names are invented. The app shows the credit wherever a sample photo appears.
+
+The video uses the same photos. Its music is from "Happy Beats / Business Moves Vol. 12" by Sascha Ende, [ende.app](https://ende.app/en) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), shortened and mixed with sound effects from [Kenney](https://kenney.nl/) (CC0).
 
 ## Deploy
 
