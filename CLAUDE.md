@@ -48,7 +48,7 @@ npm run eval         # accuracy test; needs a Gemini key and photos in eval/data
 
 ## Status (January 2, 2027)
 
-Live at https://verifresh-0xba.onrender.com (Render free plan, Neon `production`). Pushing to `main` redeploys it. `verifresh.onrender.com` is someone else's app. Held-out accuracy is measured and published: 205 of 300 (68.3%), prompt version 2. Four credited samples are in `api/samples/`. Runs on iOS in Expo Go (simulator only; see README). Not done yet: standalone iOS build, anything on Android.
+Live at https://verifresh-0xba.onrender.com (Render free plan, Neon `production`). Pushing to `main` does not redeploy it: Render isn't connected to GitHub, so use Manual Deploy in its dashboard. `verifresh.onrender.com` is someone else's app. Held-out accuracy is measured and published: 205 of 300 (68.3%), prompt version 2. Four credited samples are in `api/samples/`. Runs on iOS in Expo Go (simulator only; see README). Not done yet: standalone iOS build, anything on Android.
 
 - The published figure lives in `shared/src/accuracy.ts` and `README.md`. `eval/published.test.ts` fails if either stops matching the results file, or if `PROMPT_VERSION` changes without a new held-out run.
 - Sample photos are served exactly as stored. Re-encoding one changes its hash and drops its credit from reports.
