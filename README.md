@@ -4,9 +4,9 @@ VeriFresh helps the person receiving a produce delivery record its condition bef
 
 **[Try the live demo](https://verifresh-0xba.onrender.com)**: no sign-up, and four sample deliveries to grade. The free server sleeps when idle, so the first visit can take about a minute to load.
 
-[![A wrinkled, rotting tomato beside the words: Bad delivery? Get it on record before the truck leaves.](brag-output/brag.jpg)](brag-output/brag.mp4)
+[![VeriFresh in use: a rotting tomato is graded "Poor", the receiver rejects the delivery with a reason, and the report opens showing "Unchanged since it was sent".](brag-output/preview.gif)](https://cdn.jsdelivr.net/gh/shinderohit127/verifresh@main/brag-output/brag.mp4)
 
-**[Watch the 25-second video](brag-output/brag.mp4)**: a sample delivery from photo to report.
+**[Watch it with sound](https://cdn.jsdelivr.net/gh/shinderohit127/verifresh@main/brag-output/brag.mp4)** (25 seconds).
 
 **Status:** v1 is live. In a held-out test the AI grade matched the label on 68.3% (205 of 300) of photos. [Details and limits](#accuracy).
 
