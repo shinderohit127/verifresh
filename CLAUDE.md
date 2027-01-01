@@ -41,6 +41,7 @@ npm run eval         # accuracy test; needs a Gemini key and photos in eval/data
 ## Gotchas
 
 - The API runs without a build step, so imports need the `.ts` extension and syntax that needs compiling (enums, parameter properties) won't run.
+- Neon project `verifresh-neon`: branch `production` is the live demo, `dev` is for tests. Never point local work at `production`. `neon checkout` and `neon env pull` write connection strings into `.env`; leave `DATABASE_URL` blank there for everyday work. Some networks' DNS refuses `*.neon.tech` addresses.
 - Without `DATABASE_URL` the API uses PGlite, stored in `.data/`. Only one process can use that folder at a time. PGlite has one connection, so tests don't exercise real Postgres locking.
 - `z.config({ jitless: true })` must stay at the top of `shared/src/index.ts`, or the browser's security policy reports errors.
 - Record payloads are stored as text, not jsonb, because jsonb reorders keys and would change the hash.
